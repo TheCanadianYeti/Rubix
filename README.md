@@ -53,3 +53,9 @@ Clone the repository:
 ```powershell
 git clone [https://github.com/TheCanadianYeti/rubix.git](https://github.com/TheCanadianYeti/rubix.git)
 cd rubix
+```
+
+## Author
+
+[Marcus Podnar](https://marcus.podnar.ca) · [GitHub](https://github.com/TheCanadianYeti) · [LinkedIn](https://www.linkedin.com/in/marcus-podnar-582187260/)
+
